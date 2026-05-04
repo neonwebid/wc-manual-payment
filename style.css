@@ -1,0 +1,128 @@
+/* Global & Frontend Form */
+.wcmp-form-container {
+    max-width: 450px;
+    padding: 25px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    background: #fff;
+    margin: 20px 0;
+}
+
+.wcmp-form-group {
+    margin-bottom: 15px;
+}
+
+.wcmp-form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.wcmp-form-group input,
+.wcmp-form-group select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.wcmp-submit-btn {
+    width: 100%;
+    background: #111;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.wcmp-submit-btn:hover {
+    background: #333;
+}
+
+.wcmp-alert {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.wcmp-success-alert {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.wcmp-error-alert {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* Buttons in Thankyou/View Order */
+.wcmp-action-box {
+    margin: 20px 0;
+    border: 2px dashed #ddd;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.wcmp-action-btn {
+    display: inline-block;
+    width: 100%;
+    font-weight: bold;
+}
+
+/* Admin Order Details */
+.wcmp-admin-info-box {
+    clear: both;
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-left: 4px solid #007cba;
+    border-radius: 4px;
+}
+
+.wcmp-admin-info-box h4 {
+    margin: 0 0 10px 0;
+    color: #1d2327;
+}
+
+.wcmp-admin-info-box p {
+    margin: 4px 0;
+    font-size: 13px;
+    color: #50575e;
+}
+
+.wcmp-admin-info-box .button-primary {
+    margin-top: 10px;
+}
+
+/* Sidebar Meta Box */
+.wcmp-sidebar-data {
+    background: #fdfdfd;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.wcmp-sidebar-data a.button {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Order List Column */
+.wcmp-status-badge {
+    color: #166534;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
